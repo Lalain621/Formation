@@ -1210,10 +1210,10 @@
    "caption": "VEC",
    "isTrailer": false,
    "minPersonnel": 2,
-   "maxPersonnel": 4,
+   "maxPersonnel": 2,
    "staff": {
     "min": 2,
-    "max": 4,
+    "max": 2,
     "training": {
      "Sécurité civile": {
       "rescue_dogs": {
